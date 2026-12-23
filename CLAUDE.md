@@ -40,6 +40,9 @@ Lançar via Agent tool com `subagent_type` igual ao nome do arquivo (sem `.md`):
 - **derived**: só site → CSS vars > declarações > inferido, com confidence ladder
 - **hybrid**: manual + site com conflitos → manual primário, conflitos em `tokens-decisions.md`
 
+- **do brief**: cliente sem site que sirva (o atual é o que vai embora) → `<destino>/_inputs/briefing.md` é o manual, em modo canonical. O brief traz tema, matiz da marca tirado da fonte primária (CSS de produção, não print), fontes com woff2 embutível, contraste do texto principal entre 11 e 13 e do acento como tinta em 4,5, e a lista de classes do protótipo que vai consumir. Pular brand-discovery e static-extract. O destino é uma pasta DENTRO do cliente, por caminho absoluto, nunca uma subpasta daqui.
+  Depois: `tokens.css` inteiro no `:root` do protótipo, zero hex fora dos tokens, e `node _scripts/diff-prototipo.mjs <ds> <index.html>` dando 0. Desvio do protótipo que é melhoria volta pro design system. Provas nos dois temas por `data-theme`. Decisão visual que o Biel aprovou no olho vence a régua: registrar o número medido no comentário do token.
+
 A decisão de modo é explícita no preflight.
 
 ## Servidor local, screenshots, exports
