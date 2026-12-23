@@ -487,7 +487,7 @@ moodboard:
 
 ## 1. Visual Theme & Atmosphere
 
-O padrão dos painéis e apps do Biel desde 27/09/2026. A estrutura, a tipografia e o acabamento vêm do design system da Gu.ia (protótipo E, `Clientes\Claudia Barradas\design-system\`), aprovado por ele como o mais refinado da casa. A paleta continua a do painel do Instagram e do painel da lain: canvas escuro frio `#101216`, teal `#4fc7bb` como acento único e as cores de dado com significado fixo. Tema escuro é o único tema. Canvas liso: sem textura, sem grade, sem gradiente, sem glow.
+O padrão dos painéis e apps do Biel desde 27/09/2026. A estrutura, a tipografia e o acabamento vêm do design system da Gu.ia (protótipo E, `ARQUIVO\2026\clientes\Claudia Barradas\design-system\`), aprovado por ele como o mais refinado da casa. A paleta continua a do painel do Instagram e do painel da lain: canvas escuro frio `#101216`, teal `#4fc7bb` como acento único e as cores de dado com significado fixo. Tema escuro é o único tema. Canvas liso: sem textura, sem grade, sem gradiente, sem glow.
 
 ## 2. Color Palette & Roles
 

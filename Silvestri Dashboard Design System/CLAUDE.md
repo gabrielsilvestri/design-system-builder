@@ -6,7 +6,7 @@ O design system padrão de todo painel, dashboard e app interno do Biel, decidid
 
 ## De onde vem cada parte
 
-- Estrutura, tipografia (Hanken Grotesk), raios (12 controle, 16 painel), espaçamento em múltiplo de 4, sombras suaves, receitas de barra, cartão, indicador e botão: design system da Gu.ia, `D:\AI\Lain\Clientes\Claudia Barradas\design-system\` e protótipo E. Não se copia nada que é da cliente (roxo, folha, papel, selo Gu, tema claro).
+- Estrutura, tipografia (Hanken Grotesk), raios (12 controle, 16 painel), espaçamento em múltiplo de 4, sombras suaves, receitas de barra, cartão, indicador e botão: design system da Gu.ia, `D:\AI\Lain\ARQUIVO\2026\clientes\Claudia Barradas\design-system\` e protótipo E. Não se copia nada que é da cliente (roxo, folha, papel, selo Gu, tema claro).
 - Paleta: painel do Instagram e painel da lain (canvas `#101216`, teal `#4fc7bb`, tinta `#bcc2c9`, cores de dado com significado fixo).
 
 ## Regras
